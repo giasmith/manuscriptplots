@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manuscriptplots"
+version = "0.1.0"
+description = "A lightweight Matplotlib toolkit for publication-ready scientific figures"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Gia Smith"}]
+keywords = ["matplotlib", "science", "research", "publication", "visualization", "plots"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = ["matplotlib>=3.7", "numpy>=1.23"]
+
+[project.urls]
+Homepage = "https://github.com/giasmith/manuscriptplots"
+Repository = "https://github.com/giasmith/manuscriptplots"
+Issues = "https://github.com/giasmith/manuscriptplots/issues"
+Changelog = "https://github.com/giasmith/manuscriptplots/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
